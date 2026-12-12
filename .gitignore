@@ -6,6 +6,9 @@ timestamps/
 comtool/
 configstore/
 
+# macOS Finder metadata
+.DS_Store
+
 # github config for company environment
 .gitconfig-github
 
@@ -24,6 +27,12 @@ nvim/lua/config/secrets.lua
 zsh/.zprezto
 zsh/.zcompdump*
 zsh/.zsh_history*
+zsh/.zsh_sessions/
+
+# Raycast installed extensions, runtime cache, and local credentials
+raycast/extensions/
+raycast/node-compile-cache/
+raycast/ai/providers.yaml
 
 # herdr runtime data
 herdr/session.json

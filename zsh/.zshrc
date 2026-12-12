@@ -80,3 +80,20 @@ fi
 #
 
 [ -f "$HOME/.config/shell/common.sh" ] && . "$HOME/.config/shell/common.sh"
+
+#
+# Proxy on/off helpers
+#
+
+proxy() {
+    export http_proxy=http://127.0.0.1:13659
+    export https_proxy=http://127.0.0.1:13659
+    export all_proxy=socks5://127.0.0.1:13659
+    export no_proxy=localhost,127.0.0.1
+    echo "Proxy ON → http://127.0.0.1:13659"
+}
+
+noproxy() {
+    unset http_proxy https_proxy all_proxy no_proxy
+    echo "Proxy OFF"
+}

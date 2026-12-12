@@ -2,6 +2,7 @@
 
 Personal dotfiles managed in `~/.config`, including configurations for:
 
+- **rex** — [Rex](rex/README.md) macOS terminal keymap for panes, tabs, and sessions across Mac, server, and pod
 - **ghostty** — [Ghostty](https://ghostty.org/) terminal emulator configuration (splits, navigation, terminal reset)
 - **nvim** — [LazyVim](https://www.lazyvim.org/) based Neovim configuration with Catppuccin Mocha theme
 - **tmux** — [Oh my tmux!](https://github.com/gpakosz/.tmux) with Catppuccin Mocha theme, vim-tmux-navigator, tpm plugins, agent-status notifications
@@ -183,6 +184,22 @@ Features: `copy-on-select`, `background-opacity = 0.88`, `background-blur-radius
 | `Cmd+K` | Clear screen + scrollback | macOS default |
 | `Ctrl+Shift+R` | Reset terminal (fix garbled output after SSH disconnect) | custom |
 | `Cmd+Shift+,` | Reload config | macOS default |
+
+### Rex (macOS terminal and session multiplexer)
+
+The only Rex prefix is `` ` `` (backtick). `Alt` is the macOS Option key.
+
+| Key | Action |
+|-----|--------|
+| `Ctrl + arrow keys` / `Ctrl+H/J/K/L` | Focus a neighboring pane, including panes running agents |
+| `prefix + arrow keys` / `Alt + arrow keys` | Resize a pane in steps of 1 / 5 |
+| `prefix + Shift + arrow keys` | Move a pane in that direction |
+| `prefix + -` / `_` | Split down / right |
+| `prefix + z` / `Space` | Toggle pane zoom / balance the split layout |
+| `Cmd+1-9` / `Alt+Cmd+1-9` | Jump to a session across hosts / a tab in the current session |
+
+See the [Rex guide](rex/README.md), [complete key reference](rex/KEYBINDINGS.md),
+and [agent orchestration guide](rex/ORCHESTRATION.md).
 
 ### Tmux (Oh my tmux!, prefix = `` ` ``)
 
